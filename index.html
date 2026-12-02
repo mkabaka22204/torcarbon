@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TorCarbon Consults</title>
+<meta name="description" content="An environmental consultancy connecting carbon projects with global buyers through transparent, sustainable climate solutions."/>
+<link rel="icon" href="/favicon.ico"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --primary: #0f5132;
+    --primary-foreground: #ffffff;
+    --primary-hover: #0b4226;
+    --secondary: #ecfdf5;
+    --border: #e5e7eb;
+    --background: #ffffff;
+    --muted: #f3f4f6;
+    --text-primary: #111827;
+    --text-secondary: #6b7280;
+    --accent: #10b981;
+    --chart-1: #dcfce7;
+    --chart-2: #bbf7d0;
+    --chart-3: #86efac;
+    --chart-4: #4ade80;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; color: var(--text-primary); background: var(--background); line-height: 1.6; }
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 0.75rem 1.5rem; border-radius: 9999px; font-weight: 600; font-size: 0.875rem;
+    transition: all 0.3s ease; cursor: pointer; border: none;
+  }
+  .btn-primary { background: var(--primary); color: var(--primary-foreground); }
+  .btn-primary:hover { background: var(--primary-hover); transform: translateY(-2px); }
+  .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+  .btn-outline:hover { background: var(--primary); color: var(--primary-foreground); }
+  .section { padding: 5rem 1.5rem; }
+  .section-title { text-align: center; margin-bottom: 3rem; }
+  .section-title h2 { font-size: 2.25rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem; letter-spacing: -0.02em; }
+  .section-title p { color: var(--text-secondary); font-size: 1.125rem; max-width: 600px; margin: 0 auto; }
+  .badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+  .badge-green { background: var(--chart-1); color: var(--primary); }
+  .floating-card {
+    background: var(--background); border: 1px solid var(--border); border-radius: 1rem;
+    padding: 2rem; transition: all 0.4s ease; cursor: default;
+  }
+  .floating-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px -10px rgba(15, 81, 50, 0.15); border-color: var(--accent); }
+  .icon-box { width: 3rem; height: 3rem; border-radius: 0.75rem; background: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; font-size: 1.5rem; color: var(--primary); }
+  h1, h2, h3, h4 { font-weight: 700; color: var(--text-primary); line-height: 1.2; }
+  .text-primary-color { color: var(--primary); }
+  .text-gradient { background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- Header / Nav -->
+<header class="fixed inset-x-0 top-0 z-50 border-b border-black/10 bg-[#f1f1f1]/95 backdrop-blur supports-[backdrop-filter]:bg-[#f1f1f1]/90 transition-shadow duration-300 shadow-none">
+  <div class="container relative">
+    <div class="flex items-center justify-between h-20">
+      <a href="/" class="flex items-center gap-2">
+        <img alt="TorCarbonConsults" src="https://images.unsplash.com/photo-1727584552853-eb8e709aa2aa?q=80&w=256&auto=format&fit=crop" width="200" height="90" style="color:transparent"/>
+        <span class="font-bold text-xl tracking-tight text-primary-color">TorCarbon<span class="text-gradient">Consults</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 font-medium text-sm text-primary">
+        <a href="#about" class="hover:text-primary transition-colors">About</a>
+        <a href="#services" class="hover:text-primary transition-colors">Services</a>
+        <a href="#approach" class="hover:text-primary transition-colors">Approach</a>
+        <a href="#sectors" class="hover:text-primary transition-colors">Sectors</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="mailto:info@torcarbonconsults.com" class="btn btn-primary hidden sm:flex">Email Us</a>
+        <button class="md:hidden text-primary">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative isolate overflow-hidden pt-32 pb-20 lg:pt-48 lg:pb-32 bg-gradient-to-b from-[#f1f1f1]/95 to-white">
+  <div class="absolute inset-0 -z-10 bg-[url('https://images.unsplash.com/photo-1727584552853-eb8e709aa2aa?q=80&w=1331&auto=format&fit=crop')] bg-cover bg-center opacity-60 blur-[2px]"></div>
+  <div class="container relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-10 text-center">
+    <div class="mx-auto max-w-2xl">
+      <span class="badge badge-green mb-4 inline-block">Climate Solutions</span>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight mb-6 text-primary-color">
+        Connecting Carbon Projects<br/>
+        <span class="text-gradient">with Global Buyers</span>
+      </h1>
+      <p class="text-lg md:text-xl text-text-secondary max-w-xl mx-auto mb-8 leading-relaxed">
+        An environmental consultancy delivering transparent, sustainable climate solutions — from project development to verified carbon credits.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#services" class="btn btn-primary w-full sm:w-auto">Explore Services</a>
+        <a href="#about" class="btn btn-outline w-full sm:w-auto">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section bg-white">
+  <div class="container">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="fade-in">
+        <span class="badge badge-green mb-4 inline-block">About Us</span>
+        <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">Why TorCarbon?</h2>
+        <p class="text-text-secondary mb-6 leading-relaxed">
+          Founded to accelerate the transition to a sustainable future, <strong>TorCarbon</strong> combines rigorous science with market-focused expertise. We develop climate solutions that are technically robust, commercially viable, and designed to deliver measurable emissions reduction.
+        </p>
+        <p class="text-text-secondary mb-8 leading-relaxed">
+          Our multidisciplinary team works across research, engineering, and policy to create practical pathways for clean energy, nature-based solutions, and circular systems that build long-term value.
+        </p>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3"><span class="text-primary">✓</span> Carbon Project Development</li>
+          <li class="flex items-start gap-3"><span class="text-primary">✓</span> Validation &amp; Verification</li>
+          <li class="flex items-start gap-3"><span class="text-primary">✓</span> Carbon Credit Trading</li>
+          <li class="flex items-start gap-3"><span class="text-primary">✓</span> Net-Zero Advisory</li>
+        </ul>
+      </div>
+      <div class="fade-in" style="transition-delay: 0.2s;">
+        <div class="relative">
+          <img alt="TorCarbon team" src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=800&auto=format&fit=crop" class="rounded-2xl shadow-2xl border-4 border-white"/>
+          <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg border border-border">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-chart-2 flex items-center justify-center text-primary font-bold">TC</div>
+              <div>
+                <div class="font-semibold text-primary">TorCarbon Consults</div>
+                <div class="text-xs text-text-secondary">Kampala, Uganda</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section bg-[#f3f4f6]">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-green mb-4 inline-block">Our Services</span>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">Carbon advisory and project delivery</h2>
+      <p class="text-text-secondary mb-8 max-w-2xl mx-auto leading-relaxed">
+        We help climate projects move from early concept to verified carbon credits through expert project development, rigorous monitoring, and trusted market connections.
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="floating-card fade-in">
+        <div class="icon-box">🌱</div>
+        <h3 class="text-xl font-bold mb-3">Carbon Project Development</h3>
+        <p class="text-text-secondary">End-to-end development of high-integrity carbon projects across AFOLU, renewable energy, and transport sectors.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.1s;">
+        <div class="icon-box">✅</div>
+        <h3 class="text-xl font-bold mb-3">Validation &amp; Verification</h3>
+        <p class="text-text-secondary">MRV systems and third-party verification to ensure credits meet the highest integrity standards.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.2s;">
+        <div class="icon-box">💱</div>
+        <h3 class="text-xl font-bold mb-3">Carbon Credit Trading</h3>
+        <p class="text-text-secondary">Connecting project developers with global buyers through transparent market transactions.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.3s;">
+        <div class="icon-box">📊</div>
+        <h3 class="text-xl font-bold mb-3">Net-Zero Advisory</h3>
+        <p class="text-text-secondary">Advisory services for carbon markets, climate finance, and corporate net-zero strategies.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.4s;">
+        <div class="icon-box">📚</div>
+        <h3 class="text-xl font-bold mb-3">Capacity Building &amp; Training</h3>
+        <p class="text-text-secondary">Workshops and technical training to build local expertise in carbon project design and delivery.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.5s;">
+        <div class="icon-box">🌍</div>
+        <h3 class="text-xl font-bold mb-3">Climate Finance Advisory</h3>
+        <p class="text-text-secondary">Structuring finance for climate projects, connecting developers with funding partners and investors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach Section -->
+<section id="approach" class="section bg-white">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-green mb-4 inline-block">Our Approach</span>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">A structured path from opportunity to market</h2>
+      <p class="text-text-secondary mb-8 max-w-2xl mx-auto leading-relaxed">
+        A clear, end-to-end workflow that takes projects from initial potential through technical design, robust monitoring, and market participation.
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="floating-card fade-in">
+        <div class="icon-box">1️⃣</div>
+        <h3 class="text-xl font-bold mb-3">Opportunity</h3>
+        <p class="text-text-secondary">Identify high-potential sites and assess feasibility for carbon project development.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.1s;">
+        <div class="icon-box">2️⃣</div>
+        <h3 class="text-xl font-bold mb-3">Design</h3>
+        <p class="text-text-secondary">Technical design of project architecture, baselines, and monitoring frameworks.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.2s;">
+        <div class="icon-box">3️⃣</div>
+        <h3 class="text-xl font-bold mb-3">MRV</h3>
+        <p class="text-text-secondary">Monitoring, Reporting &amp; Verification systems to track emissions reductions with integrity.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.3s;">
+        <div class="icon-box">4️⃣</div>
+        <h3 class="text-xl font-bold mb-3">Validate</h3>
+        <p class="text-text-secondary">Third-party validation against leading carbon standards (Verra, Gold Standard, etc.).</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.4s;">
+        <div class="icon-box">5️⃣</div>
+        <h3 class="text-xl font-bold mb-3">Issue</h3>
+        <p class="text-text-secondary">Carbon credit issuance and registration on reputable registries.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.5s;">
+        <div class="icon-box">6️⃣</div>
+        <h3 class="text-xl font-bold mb-3">Market</h3>
+        <p class="text-text-secondary">Connect verified credits with global buyers through transparent market transactions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sectors Section -->
+<section id="sectors" class="section bg-[#f3f4f6]">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-green mb-4 inline-block">Focus Areas</span>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">Sectors we work across</h2>
+      <p class="text-text-secondary mb-8 max-w-2xl mx-auto leading-relaxed">
+        Our delivery model adapts to high-impact sectors where strong project design and measurable outcomes are critical.
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="floating-card fade-in">
+        <div class="icon-box">🌳</div>
+        <h3 class="text-xl font-bold mb-3">AFOLU</h3>
+        <p class="text-text-secondary">Agriculture, Forestry and Other Land Use — nature-based carbon solutions.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.1s;">
+        <div class="icon-box">⚡</div>
+        <h3 class="text-xl font-bold mb-3">Renewable Energy</h3>
+        <p class="text-text-secondary">Solar, wind, and clean energy projects displacing fossil fuel emissions.</p>
+      </div>
+      <div class="floating-card fade-in" style="transition-delay: 0.2s;">
+        <div class="icon-box">🚇</div>
+        <h3 class="text-xl font-bold mb-3">Transport (E-mobility)</h3>
+        <p class="text-text-secondary">Electric vehicle infrastructure and sustainable transport initiatives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#0f5132] text-white relative overflow-hidden">
+  <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1727584552853-eb8e709aa2aa?q=80&w=1331&auto=format&fit=crop')] bg-cover bg-center opacity-30"></div>
+  <div class="container relative z-10">
+    <div class="grid md:grid-cols-4 gap-8 mb-12">
+      <div>
+        <h3 class="text-2xl font-bold mb-4 text-gradient">TorCarbon<span class="text-white">Consults</span></h3>
+        <p class="text-[#bbf7d0] max-w-sm leading-relaxed">
+          Connecting carbon projects with global buyers through transparent, sustainable climate solutions.
+        </p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4 uppercase tracking-wider text-xs">Navigate</h4>
+        <ul class="space-y-3 text-[#bbf7d0]/90">
+          <li><a href="#" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+          <li><a href="#approach" class="hover:text-white transition-colors">Approach</a></li>
+          <li><a href="#sectors" class="hover:text-white transition-colors">Sectors</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4 uppercase tracking-wider text-xs">Contact</h4>
+        <p class="mt-2 text-[#bbf7d0]/90 leading-relaxed">
+          TorCarbon Consults<br/>
+          Kampala, Uganda
+        </p>
+        <a href="mailto:info@torcarbonconsults.com" class="mt-4 inline-block text-[#bbf7d0] hover:text-white transition-colors">
+          info@torcarbonconsults.com
+        </a>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4 uppercase tracking-wider text-xs">Social</h4>
+        <div class="flex gap-4">
+          <a href="#" class="w-10 h-10 rounded-full bg-[#bbf7d0]/20 flex items-center justify-center hover:bg-[#bbf7d0] hover:text-[#0f5132] transition-colors">in</a>
+          <a href="#" class="w-10 h-10 rounded-full bg-[#bbf7d0]/20 flex items-center justify-center hover:bg-[#bbf7d0] hover:text-[#0f5132] transition-colors">X</a>
+          <a href="#" class="w-10 h-10 rounded-full bg-[#bbf7d0]/20 flex items-center justify-center hover:bg-[#bbf7d0] hover:text-[#0f5132] transition-colors">▶</a>
+          <a href="#" class="w-10 h-10 rounded-full bg-[#bbf7d0]/20 flex items-center justify-center hover:bg-[#bbf7d0] hover:text-[#0f5132] transition-colors">✉</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-[#bbf7d0]/30 pt-8 flex flex-col md:flex-row justify-between items-center text-[#bbf7d0]/70 text-sm">
+      <p>© 2026 TorCarbon Consults. All rights reserved.</p>
+      <div class="flex gap-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition-colors">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+  
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
